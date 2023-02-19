@@ -7,4 +7,4 @@ Popis:
 1. #include 
 2. __builtin_gcd()
 3. __builtin_popcount()
-4. Kako se koristiti nasumicnosti u C++
+4. Kako se koristiti nasumicnoscu u C++
