@@ -17,7 +17,7 @@ Prakticki kategorija za sve sto ne spada u ostale kategorije.
 * DP
 * Binarno lifting (Binarno podizanje)
 * Bitmaske
-* Hashing (Hashiranje
+* Hashing (Hashiranje)
 * Suffix/prefix
 * Suffix array
 * Divide and conquer
