@@ -11,6 +11,9 @@ Bez matematike nema ni natjecateljskog programiranja, tako da je cest slucaj da 
 ## Opcenito i neki temeljni algoritmi
 Kako bismo bili sposobni nauciti algoritme potrebno je znati odreden "rjecnik" algoritama, kao i najosnovnije algoritme - jer mnoge daljenje metode se zasnivaju na idejama tih temeljnih algoritama.
 * **Uvod u algoritme** 
+* **Suffix/prefix**
+* **Svojstva specificnih stringova**
+* Premetanje (permutacije)
 ## Prikazivanje podataka i metode rjesavanja (racunanja)
 Prakticki kategorija za sve sto ne spada u ostale kategorije. 
 * **Binary search**
@@ -18,7 +21,6 @@ Prakticki kategorija za sve sto ne spada u ostale kategorije.
 * **Binary lifting (Binarno podizanje)**
 * **Bitmaske**
 * **Hashing (Hashiranje)**
-* **Suffix/prefix**
 * Suffix array
 * **Divide and conquer**
 * Divide and conquer optimizacija
