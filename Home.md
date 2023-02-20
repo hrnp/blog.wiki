@@ -4,8 +4,8 @@ Sadrzaj je podjeljen u vise skupina:
 ### 1. [C++](https://github.com/hrnp/blog/wiki/Cplusplus)
 U ovoj kategoriji govorimo o specificnostima, prednostima (i manama), i trikovima C++.  
 ### 2. Algoritmi 
-Sve o algoritmima i metodama rjesavanja raznih zadataka i problema.  
-### 3. Kodnica
-Knjiznica puna kodova. 
-### 4. Zadaci
+Sve o algoritmima i metodama rjesavanja raznih zadataka i problema.   
+### 3. Zadaci
 Razna objasnjenja i lista zadataka.  
+### 4. Ostalo  
+Kako se kvalitetno pripremiti za natjecanje, korisni trikovi za raditi prije i za vrijeme natjecanja, strukturiranje koda, itd.
