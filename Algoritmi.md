@@ -3,6 +3,11 @@
 Algoritmi su glavni alat svakog natjecatelja u programiranju. Oni omogucavaju rjesavanje svakakvih zadataka i problema. Oni nam takoder pomazu pojednostaviti pojedine probleme - svesti ih na nesto sto znamo rjesiti veoma lako. [Kako se sluziti ovim blogom.](https://github.com/hrnp/blog/wiki#kako-se-sluziti-ovim-blogom)
 
 ***
+## Matematika u NP
+Bez matematike nema ni natjecateljskog programiranja, tako da je cest slucaj da dobri informaticari budu dobri matematicari na natjecanjima. Ovo nikako nije matematicki pristup matematickim temama, stoga za kvalitetno ucenja matematike potrazite druge izvore. 
+* Uvod u kombinatoriku
+* Uvod u geometriju
+* Uvod u algebru
 ## Opcenito i neki temeljni algoritmi
 Kako bismo bili sposobni nauciti algoritme potrebno je znati odreden "rjecnik" algoritama, kao i najosnovnije algoritme - jer mnoge daljenje metode se zasnivaju na idejama tih temeljnih algoritama.
 * Uvod u algoritme 
