@@ -1,3 +1,7 @@
+# Algoritmi
+
+Algoritmi su glavni alat svakog natjecatelja u programiranju.  
+
 todo:
 bfs
 dfs
