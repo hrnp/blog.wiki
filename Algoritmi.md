@@ -26,6 +26,7 @@ Grafovi su jedan od najvaznijih struktura natjecateljskog programiranja, te post
 * MST (MRS)
 * Eulerov put
 * Hamiltonov put
+* LCA (NZP)
 * Mostovi
 * Artikulacijske tocke
 * _Centroidna dekompozicija_  
