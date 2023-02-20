@@ -28,12 +28,11 @@ Grafovi su jedan od najvaznijih struktura natjecateljskog programiranja, te post
 * Hamiltonov put
 * Mostovi
 * Artikulacijske tocke
-* Centroidna dekompozicija  
-* HLD (TLD)
+* _Centroidna dekompozicija_  
+* _HLD (TLD)_
 * SCC (CPK)
-* 2SAT
+* _2SAT_
 todo:
-dp
 rmq
 tournament
 fenwick
