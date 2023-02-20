@@ -1,4 +1,4 @@
-# Algoritmi
+# Algoritmi i teorija
 
 Algoritmi su glavni alat svakog natjecatelja u programiranju. Oni omogucavaju rjesavanje svakakvih zadataka i problema. Oni nam takoder pomazu pojednostaviti pojedine probleme - svesti ih na nesto sto znamo rjesiti veoma lako. 
   
