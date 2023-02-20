@@ -13,16 +13,16 @@ Kako bismo bili sposobni nauciti algoritme potrebno je znati odreden "rjecnik" a
 * **Uvod u algoritme** 
 ## Prikazivanje podataka i metode rjesavanja (racunanja)
 Prakticki kategorija za sve sto ne spada u ostale kategorije. 
-* Binary search
-* DP
-* Binarno lifting (Binarno podizanje)
-* Bitmaske
-* Hashing (Hashiranje)
-* Suffix/prefix
+* **Binary search**
+* **DP**
+* **Binary lifting (Binarno podizanje)**
+* **Bitmaske**
+* **Hashing (Hashiranje)**
+* **Suffix/prefix**
 * Suffix array
-* Divide and conquer
+* **Divide and conquer**
 * Divide and conquer optimizacija
-* Convex hull
+* **Convex hull**
 * Convex hull optimizacija
 ## Grafovi
 Grafovi su jedan od najvaznijih struktura natjecateljskog programiranja, te postoji bezbroj raznih zadataka u kojemu su oni (ili algoritmi na njima) glavna "caka" rjesenja. Pod ovu kategoriju ne svsrtavamo strukture podataka koje se temelje na grafovima. 
