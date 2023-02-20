@@ -14,6 +14,7 @@ Kako bismo bili sposobni nauciti algoritme potrebno je znati odreden "rjecnik" a
 * **Suffix/prefix**
 * **Svojstva specificnih stringova**
 * Premetanje (permutacije)
+* **Sortiranje**
 ## Prikazivanje podataka i metode rjesavanja (racunanja)
 Prakticki kategorija za sve sto ne spada u ostale kategorije. 
 * **Binary search**
