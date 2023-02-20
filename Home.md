@@ -13,4 +13,6 @@ Kako se kvalitetno pripremiti za natjecanje, korisni trikovi za raditi prije i z
 
 ***
 ## Kako se sluziti ovim blogom?  
-Kao sto cete moci primjetiti sve stranice su grupirane u kolko tolko smislene cijeline, te zatim poredanu u nekakvu listu. Imena stranica koje su **podebljanje** autor smatra da su najbitnije za procitati i usvojiti. Imena koja su _nakosena_ nisi toliko nuzna, tj. ne pojavljuju se cesto na natjecanjima. 
+Kao sto cete moci primjetiti sve stranice su grupirane u kolko tolko smislene cijeline, te zatim poredanu u nekakvu listu. Imena stranica koje su **podebljanje** autor smatra da su najbitnije za procitati i usvojiti. Imena koja su _nakosena_ nisi toliko nuzna, tj. ne pojavljuju se cesto na natjecanjima.
+  
+Takoder natpisi na engleskom biti se ovakvog oblika: engleski_naziv (hrvatski_naziv); s time da je hrvatski naziv opcionalan, ako ga nema nece ga biti. 
