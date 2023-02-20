@@ -13,7 +13,7 @@ Kako bismo bili sposobni nauciti algoritme potrebno je znati odreden "rjecnik" a
 * **Uvod u algoritme** 
 * **Suffix/prefix**
 * **Svojstva specificnih stringova**
-* Premetanje (permutacije)
+* **Premetanje (permutacije)**
 * **Sortiranje**
 ## Prikazivanje podataka i metode rjesavanja (racunanja)
 Prakticki kategorija za sve sto ne spada u ostale kategorije. 
