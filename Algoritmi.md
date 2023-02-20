@@ -11,10 +11,19 @@ Bez matematike nema ni natjecateljskog programiranja, tako da je cest slucaj da 
 ## Opcenito i neki temeljni algoritmi
 Kako bismo bili sposobni nauciti algoritme potrebno je znati odreden "rjecnik" algoritama, kao i najosnovnije algoritme - jer mnoge daljenje metode se zasnivaju na idejama tih temeljnih algoritama.
 * **Uvod u algoritme** 
-* **Binary search**
-* **DP**
-* Meet in the middle
-* Binary lifting
+## Prikazivanje podataka i metode rjesavanja (racunanja)
+Prakticki kategorija za sve sto ne spada u ostale kategorije. 
+* Binary search
+* DP
+* Binarno lifting (Binarno podizanje)
+* Bitmaske
+* Hashing (Hashiranje
+* Suffix/prefix
+* Suffix array
+* Divide and conquer
+* Divide and conquer optimizacija
+* Convex hull
+* Convex hull optimizacija
 ## Grafovi
 Grafovi su jedan od najvaznijih struktura natjecateljskog programiranja, te postoji bezbroj raznih zadataka u kojemu su oni (ili algoritmi na njima) glavna "caka" rjesenja. Pod ovu kategoriju ne svsrtavamo strukture podataka koje se temelje na grafovima. 
 * **Uvod u grafove**
@@ -33,18 +42,14 @@ Grafovi su jedan od najvaznijih struktura natjecateljskog programiranja, te post
 * _HLD (TLD)_
 * SCC (CPK)
 * _2SAT_
-todo:
-rmq
-tournament
-fenwick
-treap
-convex hull
-trie
-d&q
-d&q optimisation
-li chao tree
-persistant segment tree
-olbat
-suffix array
-rolling hash
-bitmasks
+## Strukture podataka
+Glavni smisao natjecateljskog programiranja su strukture podataka jer su one najprimjenjivije u stvarnome zivotu. Omogucavaju nam snaznu manipulaciju razlitih informacija sa odlicnom slozenoscu. 
+* Fenwick
+* Tournament stablo
+* Trie
+* Propagacije u tournament stablu
+* Convex hull
+* Perzistentno tournament stablo
+* Li Chao tree
+* Eer tree (Olbat stablo)
+* Treap (Strpa) 
